@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T05:11:30.607865+00:00",
-  "count": 14,
+  "generatedAt": "2026-11-30T05:48:23.552871+00:00",
+  "count": 16,
   "errorCount": 0,
   "events": [
     {
@@ -240,6 +240,40 @@
       "outline": "This event is organised by Institute of Singapore Chartered Accountants (ISCA). The course is designed to enable RFAs to demonstrate knowledge and understanding of AML/CFT legislations, regulatory trends and developments in Singapore, knowledge and understanding of the AML/CFT environment in Singapore and international trends and typologies, knowledge and understanding of how to carry out risk assessment and conduct various types of customer due diligence, familiarity with ACRA Guidelines for RFAs and awareness of how ACRA’s Compliance review and inspections impact RFAs.",
       "eventLink": "https://www.silecpdcentre.sg/EventDetails/?EventID=7562",
       "detailUrl": "https://www.silecpdcentre.sg/EventDetails/?EventID=7562"
+    },
+    {
+      "id": 8103,
+      "title": "NUS Faculty of Law Graduate Programmes and Auditing Programme AY2026/2027 Semester 2+",
+      "mandatory": false,
+      "format": "In-person",
+      "dateFrom": "2027-01-11",
+      "dateTo": "2027-05-04",
+      "venue": "NUS Faculty of Law",
+      "organiser": "National University of Singapore Faculty of Law",
+      "practiceArea": "Others/Multi-disciplinary",
+      "mecSegment": "NA",
+      "ptsValue": 72.0,
+      "ptsType": "cpd",
+      "outline": "Event Link",
+      "eventLink": "https://www.silecpdcentre.sg/EventDetails/?EventID=8103",
+      "detailUrl": "https://www.silecpdcentre.sg/EventDetails/?EventID=8103"
+    },
+    {
+      "id": 8057,
+      "title": "SMU Yong Pung How School of Law Auditing Programme AY2026-27 Term 2+",
+      "mandatory": false,
+      "format": "In-person",
+      "dateFrom": "2027-01-11",
+      "dateTo": "2027-04-09",
+      "venue": "Singapore Management University",
+      "organiser": "Singapore Management University",
+      "practiceArea": "Others/Multi-disciplinary",
+      "mecSegment": "NA",
+      "ptsValue": 54.0,
+      "ptsType": "cpd",
+      "outline": "SMU Yong Pung How School of Law is pleased to invite members of the legal fraternity in Singapore and other interested parties to apply to audit selected LLB courses offered by the school. Participants are welcome to attend and observe seminars taught by our instructors. They are exempted from course requirements and a certificate of attendance will be awarded at the end of the course upon meeting the attendance requirements.",
+      "eventLink": "https://smula.smu.edu.sg/newsletter/auditing-AY2627T2?newsletter",
+      "detailUrl": "https://www.silecpdcentre.sg/EventDetails/?EventID=8057"
     }
   ]
 }
