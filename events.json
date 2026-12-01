@@ -1,25 +1,8 @@
 {
-  "generatedAt": "2026-11-30T05:48:23.552871+00:00",
-  "count": 16,
+  "generatedAt": "2026-12-01T13:51:29.892924+00:00",
+  "count": 14,
   "errorCount": 0,
   "events": [
-    {
-      "id": 8094,
-      "title": "Deploying Turnaround Tools in Private Capital Disputes: Conflicts, Solutions, and Exit Strategies in the US$1.8 billion DyStar Saga",
-      "mandatory": false,
-      "format": "In-person",
-      "dateFrom": "2026-11-30",
-      "dateTo": "2026-11-30",
-      "venue": "Allen & Gledhill Auditorium (Level 30), One Marina Boulevard Singapore 018989",
-      "organiser": "See Event Outline",
-      "practiceArea": "Others/Multi-disciplinary",
-      "mecSegment": "NA",
-      "ptsValue": 1.0,
-      "ptsType": "cpd",
-      "outline": "This event is organised by National University of Singapore - Centre for International Law. The DyStar dispute has led to several landmark judgments of Singapore’s apex Court.  The receiver-led special situations M&A process that followed was a masterclass in high-stakes restructuring, with broader lessons for private capital disputes.  This seminar will address the tools and strategies to safeguard and realise investments, prevent or manage shareholder disputes, the tools and tactics that can be deployed to achieve favourable outcomes.",
-      "eventLink": "https://www.allenandgledhill.com/pages/allen-gledhill-cpdmec-series/",
-      "detailUrl": "https://www.silecpdcentre.sg/EventDetails/?EventID=8094"
-    },
     {
       "id": 8060,
       "title": "Accelerated Route to Fellowship in International Arbitration+",
@@ -172,23 +155,6 @@
       "outline": "In this 2-hour webinar, participants will be exposed to: (a) an overview of AI governance and regulation and some of the key considerations that shape it; (b) A comparative scan of AI regulatory approaches in five regions, namely US, EU, China, the rest of APAC and Singapore, as well as takeaways for Singapore; and (c) The use of data protection law as a regulatory tool for AI (especially generative AI).",
       "eventLink": "https://smula.smu.edu.sg/261209?newsletter",
       "detailUrl": "https://www.silecpdcentre.sg/EventDetails/?EventID=8009"
-    },
-    {
-      "id": 7837,
-      "title": "LawNet Training Workshop (9 December 2026)",
-      "mandatory": false,
-      "format": "In-person",
-      "dateFrom": "2026-12-09",
-      "dateTo": "2026-12-09",
-      "venue": "SAL Premises, Level 7, The Adelphi #07-01, Singapore 179803",
-      "organiser": "Singapore Academy of Law (LES)",
-      "practiceArea": "Professional Skills",
-      "mecSegment": "NA",
-      "ptsValue": 1.5,
-      "ptsType": "cpd",
-      "outline": "This training workshop guides attendees through the new features and functionalities of LawNet.com. Through walkthroughs and hands-on exercises, participants will learn how to use the revamped platform efficiently",
-      "eventLink": "https://store.lawnet.com/lawnet-training-workshop-09-december-2026.html",
-      "detailUrl": "https://www.silecpdcentre.sg/EventDetails/?EventID=7837"
     },
     {
       "id": 8078,
