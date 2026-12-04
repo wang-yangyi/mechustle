@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-03T23:21:52.660376+00:00",
-  "count": 14,
+  "generatedAt": "2026-12-04T12:36:01.393033+00:00",
+  "count": 15,
   "errorCount": 0,
   "events": [
     {
@@ -121,6 +121,23 @@
       "outline": "This event is organised by National University of Singapore - Centre for International Law. The UNESCO Chair on AI Law and Sustainability at NUS’ Centre for International Law invites you to a webinar exploring the UN’s role in global AI governance. The discussion will cover international cooperation, scientific assessment, human rights, sustainable development, AI accountability, incident reporting and cross-border collaboration, including the role of civil society and countries with limited technical resources. The session concludes with a moderated discussion and audience Q&A.",
       "eventLink": "https://cil.nus.edu.sg/event/the-role-of-the-united-nations-in-global-ai-governance/",
       "detailUrl": "https://www.silecpdcentre.sg/EventDetails/?EventID=8118"
+    },
+    {
+      "id": 8119,
+      "title": "[WEBINAR] Cyber Incidents and Risk Awareness for Lawyers and Law Firms",
+      "mandatory": false,
+      "format": "Webinar / Online",
+      "dateFrom": "2026-12-14",
+      "dateTo": "2026-12-14",
+      "venue": "Webinar",
+      "organiser": "The Law Society of Singapore",
+      "practiceArea": "Mandatory Ethics Component (MEC)",
+      "mecSegment": "NA",
+      "ptsValue": 1.0,
+      "ptsType": "mec",
+      "outline": "This complimentary webinar will raise awareness of the evolving cyber-related risks facing lawyers and law firms. It will examine how cyber incidents can arise through phishing, business email compromise, social engineering fraud, deepfake impersonation, ransomware, unauthorized access, and data breaches - including incidents made more convincing or efficient through the use of artificial intelligence.",
+      "eventLink": "https://www.silecpdcentre.sg/EventDetails/?EventID=8119",
+      "detailUrl": "https://www.silecpdcentre.sg/EventDetails/?EventID=8119"
     },
     {
       "id": 7562,
