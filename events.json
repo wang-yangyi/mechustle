@@ -1,25 +1,8 @@
 {
-  "generatedAt": "2026-12-04T12:36:01.393033+00:00",
+  "generatedAt": "2026-12-05T05:44:20.420147+00:00",
   "count": 15,
   "errorCount": 0,
   "events": [
-    {
-      "id": 8014,
-      "title": "[WEBINAR] Navigating Trade, Sustainability and Investment Law in the Era of Economic Security",
-      "mandatory": false,
-      "format": "Webinar / Online",
-      "dateFrom": "2026-12-04",
-      "dateTo": "2026-12-04",
-      "venue": "Webinar",
-      "organiser": "Singapore Management University",
-      "practiceArea": "International Law",
-      "mecSegment": "NA",
-      "ptsValue": 2.0,
-      "ptsType": "cpd",
-      "outline": "This seminar examines how sustainability, investment, economic security, and technological change are reshaping international economic law and legal practice.",
-      "eventLink": "https://smula.smu.edu.sg/261204?newsletter",
-      "detailUrl": "https://www.silecpdcentre.sg/EventDetails/?EventID=8014"
-    },
     {
       "id": 8090,
       "title": "[WEBINAR] Best practices for using AI tools for financial document review",
@@ -257,6 +240,23 @@
       "outline": "Get equipped with essential and practical skills required to advise and assist clients dealing with the onset of a dispute.",
       "eventLink": "https://sal.org.sg/learn/lifted/training-roadmap",
       "detailUrl": "https://www.silecpdcentre.sg/EventDetails/?EventID=7746"
+    },
+    {
+      "id": 7998,
+      "title": "Graduate Certificate in International Arbitration (2027)+",
+      "mandatory": false,
+      "format": "In-person",
+      "dateFrom": "2027-01-16",
+      "dateTo": "2027-05-15",
+      "venue": "NUS Faculty of Law",
+      "organiser": "National University of Singapore Faculty of Law",
+      "practiceArea": "Others/Multi-disciplinary",
+      "mecSegment": "NA",
+      "ptsValue": 122.5,
+      "ptsType": "cpd",
+      "outline": "Conducting arbitration properly assumes that the arbitrator understands the relevant laws, procedures, and the powers that may be exercised. This courses is designed for lawyers and non-lawyers who wish to be involved in the practice of arbitration as arbitrators. Students will be taught the basics of the law of contract, tort and evidence, the law and practice of arbitration, and will receive training in drafting directions, orders and the arbitral award.",
+      "eventLink": "https://law.nus.edu.sg/nuslawacademy/certificate-programmes/graduate-certificates/gcia/",
+      "detailUrl": "https://www.silecpdcentre.sg/EventDetails/?EventID=7998"
     }
   ]
 }
