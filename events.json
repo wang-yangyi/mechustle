@@ -1,25 +1,8 @@
 {
-  "generatedAt": "2026-12-07T05:51:12.289007+00:00",
-  "count": 15,
+  "generatedAt": "2026-12-08T09:31:46.177986+00:00",
+  "count": 14,
   "errorCount": 0,
   "events": [
-    {
-      "id": 8090,
-      "title": "[WEBINAR] Best practices for using AI tools for financial document review",
-      "mandatory": false,
-      "format": "Webinar / Online",
-      "dateFrom": "2026-12-07",
-      "dateTo": "2026-12-07",
-      "venue": "Webinar",
-      "organiser": "See Event Outline",
-      "practiceArea": "Mandatory Ethics Component (MEC)",
-      "mecSegment": "NA",
-      "ptsValue": 1.5,
-      "ptsType": "mec",
-      "outline": "This event is organised by A.B. Maximus & Co. Pte Ltd. The Guide for Using Generative AI in the Legal Sector provides guidance for contract and document reviews. This webinar dives into the AI tools to use when the document is of a financial nature. The lawyers on the panel will share how they analyse financial statements for litigation and transactions work. Accountant and AI engineer Andrew will provide insights on the AI tools for financial and other analyses of financial statements for, inter alia, detecting discrepancies and fraud.",
-      "eventLink": "https://www.abmaximus.com/sile-aiforfs",
-      "detailUrl": "https://www.silecpdcentre.sg/EventDetails/?EventID=8090"
-    },
     {
       "id": 8095,
       "title": "[WEBINAR] Navigating Issues in Bankruptcy Proceedings Including Asset Recovery and Clawbacks under the IRDA",
