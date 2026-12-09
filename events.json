@@ -1,42 +1,8 @@
 {
-  "generatedAt": "2026-12-08T09:31:46.177986+00:00",
+  "generatedAt": "2026-12-09T09:11:11.360415+00:00",
   "count": 14,
   "errorCount": 0,
   "events": [
-    {
-      "id": 8095,
-      "title": "[WEBINAR] Navigating Issues in Bankruptcy Proceedings Including Asset Recovery and Clawbacks under the IRDA",
-      "mandatory": false,
-      "format": "Webinar / Online",
-      "dateFrom": "2026-12-08",
-      "dateTo": "2026-12-08",
-      "venue": "Webinar",
-      "organiser": "Insolvency Practitioners Association of Singapore",
-      "practiceArea": "Corporate / Commercial",
-      "mecSegment": "NA",
-      "ptsValue": 2.5,
-      "ptsType": "cpd",
-      "outline": "This seminar explores asset recovery in personal insolvency under the IRDA, including jointly owned property, matrimonial asset distributions, transactions at an undervalue and unfair preferences. It examines key procedural and substantive issues in bankruptcy proceedings, drawing on recent Singapore decisions to explain how courts balance creditors’ interests against those of affected parties and the implications for practitioners and trustees.",
-      "eventLink": "https://www.ipas.org.sg/eventDetails/workshop/eitST21zcDlwTVAxckRsajZ5dUw3UT09/RlBtOG9sWFNIM3p5dXVORkhVYytndz09",
-      "detailUrl": "https://www.silecpdcentre.sg/EventDetails/?EventID=8095"
-    },
-    {
-      "id": 8104,
-      "title": "[WEBINAR] The Lawyer-Client Relationship: Everyday Ethical Dilemmas",
-      "mandatory": false,
-      "format": "Webinar / Online",
-      "dateFrom": "2026-12-08",
-      "dateTo": "2026-12-08",
-      "venue": "Webinar",
-      "organiser": "The Law Society of Singapore",
-      "practiceArea": "Mandatory Ethics Component (MEC)",
-      "mecSegment": "NA",
-      "ptsValue": 1.5,
-      "ptsType": "mec",
-      "outline": "The lawyer-client relationship presents ethical challenges at every stage of a retainer, from client onboarding and due diligence, to acting on instructions, charging fees, and ultimately bringing the engagement to an end. Drawing on the practical guidance and illustrations in Chapters 2, 3, 6 and 8 of Professional Ethics Digest 2026 (published by the Law Society in July 2026), this webinar will explore everyday dilemmas faced by practitioners.",
-      "eventLink": "https://www.silecpdcentre.sg/EventDetails/?EventID=8104",
-      "detailUrl": "https://www.silecpdcentre.sg/EventDetails/?EventID=8104"
-    },
     {
       "id": 8009,
       "title": "[WEBINAR] Global and Regional AI Governance and Regulation, and the Role of Data Protection in AI",
@@ -240,6 +206,40 @@
       "outline": "Conducting arbitration properly assumes that the arbitrator understands the relevant laws, procedures, and the powers that may be exercised. This courses is designed for lawyers and non-lawyers who wish to be involved in the practice of arbitration as arbitrators. Students will be taught the basics of the law of contract, tort and evidence, the law and practice of arbitration, and will receive training in drafting directions, orders and the arbitral award.",
       "eventLink": "https://law.nus.edu.sg/nuslawacademy/certificate-programmes/graduate-certificates/gcia/",
       "detailUrl": "https://www.silecpdcentre.sg/EventDetails/?EventID=7998"
+    },
+    {
+      "id": 8093,
+      "title": "STA Lunch Talk: Family Governance Beyond the Trust Deed: Balancing Family Wealth, Control and Succession",
+      "mandatory": false,
+      "format": "In-person",
+      "dateFrom": "2027-01-20",
+      "dateTo": "2027-01-20",
+      "venue": "Holiday Inn Singapore Atrium, Atrium Ballroom (Level 4), 317 Outram Road, Singapore 169075",
+      "organiser": "See Event Outline",
+      "practiceArea": "Private Client",
+      "mecSegment": "NA",
+      "ptsValue": 1.0,
+      "ptsType": "cpd",
+      "outline": "This event is organised by Singapore Trustees Association. Family governance now goes beyond inheritance: families separate economic ownership from management control, accommodate differing interests and capabilities, and build frameworks for long-term stewardship. This session covers separating management rights from economic benefits, leadership succession across branches, and how family constitutions, shareholders' agreements and trusts interact—including how trustees can give effect to governance objectives while meeting fiduciary duties and competing beneficiary interests.",
+      "eventLink": "https://www.silecpdcentre.sg/EventDetails/?EventID=8093",
+      "detailUrl": "https://www.silecpdcentre.sg/EventDetails/?EventID=8093"
+    },
+    {
+      "id": 8079,
+      "title": "From Cost Center to Value Driver: Strategic Legal Operations for Legal Professionals (2027)",
+      "mandatory": false,
+      "format": "In-person",
+      "dateFrom": "2027-01-20",
+      "dateTo": "2027-01-20",
+      "venue": "SAL Premises, Level 7, The Adelphi #07-01, Singapore 179803",
+      "organiser": "Singapore Academy of Law (LES)",
+      "practiceArea": "Professional Skills",
+      "mecSegment": "Yes",
+      "ptsValue": 1.5,
+      "ptsType": "mec",
+      "outline": "In an era where legal departments are shaped by digital transformation, rising costs and stakeholder expectations, our one-day programme, “From Cost Center to Value Driver: Strategic Legal Operations” empowers legal professionals to lead with confidence and agility.",
+      "eventLink": "https://store.lawnet.com/from-cost-center-to-value-driver-strategic-legal-operations-for-legal-professionals-2027.html",
+      "detailUrl": "https://www.silecpdcentre.sg/EventDetails/?EventID=8079"
     }
   ]
 }
