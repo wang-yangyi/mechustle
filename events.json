@@ -1,25 +1,8 @@
 {
-  "generatedAt": "2026-12-09T09:11:11.360415+00:00",
+  "generatedAt": "2026-12-10T12:38:02.289655+00:00",
   "count": 14,
   "errorCount": 0,
   "events": [
-    {
-      "id": 8009,
-      "title": "[WEBINAR] Global and Regional AI Governance and Regulation, and the Role of Data Protection in AI",
-      "mandatory": false,
-      "format": "Webinar / Online",
-      "dateFrom": "2026-12-09",
-      "dateTo": "2026-12-09",
-      "venue": "Webinar",
-      "organiser": "Singapore Management University",
-      "practiceArea": "Telecommunications, Media & Technology",
-      "mecSegment": "NA",
-      "ptsValue": 2.0,
-      "ptsType": "cpd",
-      "outline": "In this 2-hour webinar, participants will be exposed to: (a) an overview of AI governance and regulation and some of the key considerations that shape it; (b) A comparative scan of AI regulatory approaches in five regions, namely US, EU, China, the rest of APAC and Singapore, as well as takeaways for Singapore; and (c) The use of data protection law as a regulatory tool for AI (especially generative AI).",
-      "eventLink": "https://smula.smu.edu.sg/261209?newsletter",
-      "detailUrl": "https://www.silecpdcentre.sg/EventDetails/?EventID=8009"
-    },
     {
       "id": 8078,
       "title": "The Good, The Bad and The Ugly of Artificial Intelligence: Governance and Liability+",
@@ -240,6 +223,23 @@
       "outline": "In an era where legal departments are shaped by digital transformation, rising costs and stakeholder expectations, our one-day programme, “From Cost Center to Value Driver: Strategic Legal Operations” empowers legal professionals to lead with confidence and agility.",
       "eventLink": "https://store.lawnet.com/from-cost-center-to-value-driver-strategic-legal-operations-for-legal-professionals-2027.html",
       "detailUrl": "https://www.silecpdcentre.sg/EventDetails/?EventID=8079"
+    },
+    {
+      "id": 8023,
+      "title": "14th Developments in IP Law Series (Breach of Confidence / Privacy and Data Protection)",
+      "mandatory": false,
+      "format": "In-person",
+      "dateFrom": "2027-01-21",
+      "dateTo": "2027-01-21",
+      "venue": "Suntec Singapore Convention & Exhibition Centre",
+      "organiser": "IP Academy (Singapore)",
+      "practiceArea": "Intellectual Property",
+      "mecSegment": "NA",
+      "ptsValue": 3.0,
+      "ptsType": "cpd",
+      "outline": "Stay current on the latest IP law developments in Singapore and the UK with this flagship programme for IP professionals. Where relevant, developments in the EU, US, and Australia are also discussed in this series, which typically runs in the first quarter of the year. Get important updates on the four main domains of IP in four half-day sessions across January to February 2027: Copyright, Patents, Trade Marks / Passing Off and Breach of Confidence / Privacy and Data Protection.",
+      "eventLink": "https://iposinternational.com/academy/ip-professionals/14th-developments-in-ip-law_boc_822",
+      "detailUrl": "https://www.silecpdcentre.sg/EventDetails/?EventID=8023"
     }
   ]
 }
