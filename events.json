@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T05:15:37.683937+00:00",
-  "count": 14,
+  "generatedAt": "2026-12-23T04:32:05.834204+00:00",
+  "count": 16,
   "errorCount": 0,
   "events": [
     {
@@ -123,6 +123,23 @@
       "detailUrl": "https://www.silecpdcentre.sg/EventDetails/?EventID=7998"
     },
     {
+      "id": 8139,
+      "title": "The Skyros and the Assessment of Damages for Delayed Redelivery",
+      "mandatory": false,
+      "format": "In-person",
+      "dateFrom": "2027-01-18",
+      "dateTo": "2027-01-18",
+      "venue": "Singapore Business Federation, 160 Robinson Rd #06-01 SBF Center",
+      "organiser": "National University of Singapore Faculty of Law",
+      "practiceArea": "Corporate / Commercial",
+      "mecSegment": "NA",
+      "ptsValue": 1.0,
+      "ptsType": "cpd",
+      "outline": "In The Skyros, the Court of Appeal held that owners were entitled to substantial damages, in addition to contractual hire, when a vessel was redelivered late under a time charter, where timely redelivery would have enabled delivery to a third party. Damages were measured by the difference between the charter and market hire rates at the date of breach. This talk defends the decision and addresses criticisms of its reasoning.",
+      "eventLink": "https://law.nus.edu.sg/ewbclb/events/the-skyros-and-the-assessment-of-damages-for-delayed-redelivery/%20",
+      "detailUrl": "https://www.silecpdcentre.sg/EventDetails/?EventID=8139"
+    },
+    {
       "id": 8093,
       "title": "STA Lunch Talk: Family Governance Beyond the Trust Deed: Balancing Family Wealth, Control and Succession",
       "mandatory": false,
@@ -240,6 +257,23 @@
       "outline": "Facilitated by certified coaches and SAL legal professionals, this experience empowers you to take charge of your journey and build a meaningful, sustainable legal career, through a blend of guided reflection, peer sharing and practical tools.",
       "eventLink": "https://store.lawnet.com/lexplorer-workshop-series-1-from-self-insight-to-career-strategy-jan-feb-2027.html",
       "detailUrl": "https://www.silecpdcentre.sg/EventDetails/?EventID=8122"
+    },
+    {
+      "id": 8149,
+      "title": "The Impossible Imperative of AI Governance: The Vatican’s Magnifica Humanitas, the UN and the Struggle for Global Consensus",
+      "mandatory": false,
+      "format": "In-person",
+      "dateFrom": "2027-02-03",
+      "dateTo": "2027-02-03",
+      "venue": "Maxwell Chambers, Singapore",
+      "organiser": "See Event Outline",
+      "practiceArea": "International Law",
+      "mecSegment": "NA",
+      "ptsValue": 1.5,
+      "ptsType": "cpd",
+      "outline": "This event is organised by National University of Singapore - Centre for International Law. In this Distinguished Guest Lecture at the NUS Centre for International Law, Professor Nathaniel Persily examines the challenges of international AI governance amid differing national priorities and approaches. Drawing on Pope Leo XIV’s encyclical Magnifica Humanitas and the UN’s Global Digital Compact, he explores how countries can safeguard human dignity, share evidence of AI-related harm and shape common rules across borders. Moderated by Dr Jon Truby, the lecture includes an audience Q&A.",
+      "eventLink": "https://cil.nus.edu.sg/event/the-impossible-imperative-of-ai-governance/",
+      "detailUrl": "https://www.silecpdcentre.sg/EventDetails/?EventID=8149"
     }
   ]
 }
