@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T04:32:05.834204+00:00",
-  "count": 16,
+  "generatedAt": "2026-12-24T04:38:56.892667+00:00",
+  "count": 17,
   "errorCount": 0,
   "events": [
     {
@@ -36,6 +36,23 @@
       "outline": "SMU Yong Pung How School of Law is pleased to invite members of the legal fraternity in Singapore and other interested parties to apply to audit selected LLB courses offered by the school. Participants are welcome to attend and observe seminars taught by our instructors. They are exempted from course requirements and a certificate of attendance will be awarded at the end of the course upon meeting the attendance requirements.",
       "eventLink": "https://smula.smu.edu.sg/newsletter/auditing-AY2627T2?newsletter",
       "detailUrl": "https://www.silecpdcentre.sg/EventDetails/?EventID=8057"
+    },
+    {
+      "id": 8147,
+      "title": "Crypto Conflict (of Laws) by Nik Yeo",
+      "mandatory": false,
+      "format": "In-person",
+      "dateFrom": "2027-01-12",
+      "dateTo": "2027-01-12",
+      "venue": "CBFL Meeting Room (Elm Level 1), NUS Law (UTown)",
+      "organiser": "National University of Singapore Faculty of Law",
+      "practiceArea": "Banking and Finance",
+      "mecSegment": "NA",
+      "ptsValue": 1.0,
+      "ptsType": "cpd",
+      "outline": "This seminar covers the nascent area of choice of law in digital asset disputes, which has so far been side-stepped in much of the digital asset case law. However, it has been the subject of consultation by the Law Commission of England and Wales, it has been considered by many other law reform or advisory bodies, and has now been the subject of a very recent case (currently on appeal) before the English High Court in Director of Public Prosecutions v Qian [2026] EWHC 2509 (KB).",
+      "eventLink": "https://law.nus.edu.sg/cbfl/events/cbflss270112/",
+      "detailUrl": "https://www.silecpdcentre.sg/EventDetails/?EventID=8147"
     },
     {
       "id": 8091,
